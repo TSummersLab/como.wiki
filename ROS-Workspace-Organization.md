@@ -23,7 +23,7 @@
 
 ## devel
 
-   This contains developer files.
+   This contains developer files. You would want to source the `setup.bash` file here (in every new terminal window) to overlay the workspace on top of the environment. You can also add the `source <como_location>/workspace/devel/setup.bash` file to your `~/.bashrc` script to automatically source the workspace. If you have the UTD COMO image, this is already added to the `bashrc` file.
 
 ## src
 
@@ -65,12 +65,12 @@
 
 * ### nmea_navsat_driver
 
-   This contains the library for the satnav.
+   This contains the ros package with drivers for NMEA devices such as a GPS. This package is a submodule of [ros-drivers/nmea_navsat_driver](https://github.com/ros-drivers/nmea_navsat_driver)
 
 * ### razor_imu_9dof
 
-   This contains the library for the imu
+   This contains the ROS driver to use the Razor 9DoF IMU. This package is a submodule of [KristofRobot/razor_imu_9dof](https://github.com/KristofRobot/razor_imu_9dof)
 
 * ### rplidar_ros
 
-   This contains the library for the lidar.
+   This contains the ROS package to operate the RPLidar (A2 and A3 versions). This package is a submodule of [Slamtec/rplidar_ros](https://github.com/Slamtec/rplidar_ros).
